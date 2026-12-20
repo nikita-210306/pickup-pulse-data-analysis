@@ -1,0 +1,720 @@
+{
+  "summary": {
+    "created": 14801,
+    "completed": 14129,
+    "late_orders": 2078,
+    "cancelled": 672,
+    "late_pct": 14.71,
+    "cancelled_pct": 4.54
+  },
+  "hub_period": [
+    {
+      "hub_name": "Север",
+      "period": "17–20",
+      "created": 1347,
+      "completed": 1257,
+      "late_orders": 939,
+      "cancelled": 90,
+      "avg_prep_minutes": 51.8,
+      "late_pct": 74.7,
+      "cancelled_pct": 6.68,
+      "late_contribution_pct": 45.19
+    },
+    {
+      "hub_name": "Центр",
+      "period": "17–20",
+      "created": 1452,
+      "completed": 1371,
+      "late_orders": 268,
+      "cancelled": 81,
+      "avg_prep_minutes": 36.9,
+      "late_pct": 19.55,
+      "cancelled_pct": 5.58,
+      "late_contribution_pct": 12.9
+    },
+    {
+      "hub_name": "Запад",
+      "period": "17–20",
+      "created": 1271,
+      "completed": 1192,
+      "late_orders": 218,
+      "cancelled": 79,
+      "avg_prep_minutes": 36.6,
+      "late_pct": 18.29,
+      "cancelled_pct": 6.22,
+      "late_contribution_pct": 10.49
+    },
+    {
+      "hub_name": "Юг",
+      "period": "17–20",
+      "created": 1184,
+      "completed": 1118,
+      "late_orders": 213,
+      "cancelled": 66,
+      "avg_prep_minutes": 37.1,
+      "late_pct": 19.05,
+      "cancelled_pct": 5.57,
+      "late_contribution_pct": 10.25
+    },
+    {
+      "hub_name": "Центр",
+      "period": "остальное",
+      "created": 2750,
+      "completed": 2640,
+      "late_orders": 130,
+      "cancelled": 110,
+      "avg_prep_minutes": 29.1,
+      "late_pct": 4.92,
+      "cancelled_pct": 4.0,
+      "late_contribution_pct": 6.26
+    },
+    {
+      "hub_name": "Север",
+      "period": "остальное",
+      "created": 2546,
+      "completed": 2444,
+      "late_orders": 113,
+      "cancelled": 102,
+      "avg_prep_minutes": 29.3,
+      "late_pct": 4.62,
+      "cancelled_pct": 4.01,
+      "late_contribution_pct": 5.44
+    },
+    {
+      "hub_name": "Запад",
+      "period": "остальное",
+      "created": 2232,
+      "completed": 2161,
+      "late_orders": 99,
+      "cancelled": 71,
+      "avg_prep_minutes": 28.9,
+      "late_pct": 4.58,
+      "cancelled_pct": 3.18,
+      "late_contribution_pct": 4.76
+    },
+    {
+      "hub_name": "Юг",
+      "period": "остальное",
+      "created": 2019,
+      "completed": 1946,
+      "late_orders": 98,
+      "cancelled": 73,
+      "avg_prep_minutes": 28.8,
+      "late_pct": 5.04,
+      "cancelled_pct": 3.62,
+      "late_contribution_pct": 4.72
+    }
+  ],
+  "days": [
+    {
+      "order_date": "2026-09-07",
+      "created": 538,
+      "completed": 508,
+      "late_orders": 71,
+      "cancelled": 30,
+      "late_pct": 13.98
+    },
+    {
+      "order_date": "2026-09-08",
+      "created": 536,
+      "completed": 514,
+      "late_orders": 59,
+      "cancelled": 22,
+      "late_pct": 11.48
+    },
+    {
+      "order_date": "2026-09-09",
+      "created": 523,
+      "completed": 508,
+      "late_orders": 74,
+      "cancelled": 15,
+      "late_pct": 14.57
+    },
+    {
+      "order_date": "2026-09-10",
+      "created": 532,
+      "completed": 501,
+      "late_orders": 84,
+      "cancelled": 31,
+      "late_pct": 16.77
+    },
+    {
+      "order_date": "2026-09-11",
+      "created": 547,
+      "completed": 528,
+      "late_orders": 75,
+      "cancelled": 19,
+      "late_pct": 14.2
+    },
+    {
+      "order_date": "2026-09-12",
+      "created": 524,
+      "completed": 499,
+      "late_orders": 80,
+      "cancelled": 25,
+      "late_pct": 16.03
+    },
+    {
+      "order_date": "2026-09-13",
+      "created": 532,
+      "completed": 520,
+      "late_orders": 72,
+      "cancelled": 12,
+      "late_pct": 13.85
+    },
+    {
+      "order_date": "2026-09-14",
+      "created": 522,
+      "completed": 500,
+      "late_orders": 87,
+      "cancelled": 22,
+      "late_pct": 17.4
+    },
+    {
+      "order_date": "2026-09-15",
+      "created": 531,
+      "completed": 508,
+      "late_orders": 80,
+      "cancelled": 23,
+      "late_pct": 15.75
+    },
+    {
+      "order_date": "2026-09-16",
+      "created": 524,
+      "completed": 499,
+      "late_orders": 73,
+      "cancelled": 25,
+      "late_pct": 14.63
+    },
+    {
+      "order_date": "2026-09-17",
+      "created": 514,
+      "completed": 495,
+      "late_orders": 76,
+      "cancelled": 19,
+      "late_pct": 15.35
+    },
+    {
+      "order_date": "2026-09-18",
+      "created": 534,
+      "completed": 512,
+      "late_orders": 69,
+      "cancelled": 22,
+      "late_pct": 13.48
+    },
+    {
+      "order_date": "2026-09-19",
+      "created": 530,
+      "completed": 503,
+      "late_orders": 69,
+      "cancelled": 27,
+      "late_pct": 13.72
+    },
+    {
+      "order_date": "2026-09-20",
+      "created": 525,
+      "completed": 497,
+      "late_orders": 72,
+      "cancelled": 28,
+      "late_pct": 14.49
+    },
+    {
+      "order_date": "2026-09-21",
+      "created": 532,
+      "completed": 503,
+      "late_orders": 63,
+      "cancelled": 29,
+      "late_pct": 12.52
+    },
+    {
+      "order_date": "2026-09-22",
+      "created": 532,
+      "completed": 507,
+      "late_orders": 72,
+      "cancelled": 25,
+      "late_pct": 14.2
+    },
+    {
+      "order_date": "2026-09-23",
+      "created": 511,
+      "completed": 492,
+      "late_orders": 92,
+      "cancelled": 19,
+      "late_pct": 18.7
+    },
+    {
+      "order_date": "2026-09-24",
+      "created": 533,
+      "completed": 508,
+      "late_orders": 79,
+      "cancelled": 25,
+      "late_pct": 15.55
+    },
+    {
+      "order_date": "2026-09-25",
+      "created": 531,
+      "completed": 500,
+      "late_orders": 76,
+      "cancelled": 31,
+      "late_pct": 15.2
+    },
+    {
+      "order_date": "2026-09-26",
+      "created": 525,
+      "completed": 500,
+      "late_orders": 73,
+      "cancelled": 25,
+      "late_pct": 14.6
+    },
+    {
+      "order_date": "2026-09-27",
+      "created": 542,
+      "completed": 520,
+      "late_orders": 75,
+      "cancelled": 22,
+      "late_pct": 14.42
+    },
+    {
+      "order_date": "2026-09-28",
+      "created": 528,
+      "completed": 504,
+      "late_orders": 76,
+      "cancelled": 24,
+      "late_pct": 15.08
+    },
+    {
+      "order_date": "2026-09-29",
+      "created": 525,
+      "completed": 496,
+      "late_orders": 71,
+      "cancelled": 29,
+      "late_pct": 14.31
+    },
+    {
+      "order_date": "2026-09-30",
+      "created": 537,
+      "completed": 505,
+      "late_orders": 72,
+      "cancelled": 32,
+      "late_pct": 14.26
+    },
+    {
+      "order_date": "2026-10-01",
+      "created": 528,
+      "completed": 508,
+      "late_orders": 68,
+      "cancelled": 20,
+      "late_pct": 13.39
+    },
+    {
+      "order_date": "2026-10-02",
+      "created": 528,
+      "completed": 511,
+      "late_orders": 74,
+      "cancelled": 17,
+      "late_pct": 14.48
+    },
+    {
+      "order_date": "2026-10-03",
+      "created": 519,
+      "completed": 495,
+      "late_orders": 78,
+      "cancelled": 24,
+      "late_pct": 15.76
+    },
+    {
+      "order_date": "2026-10-04",
+      "created": 518,
+      "completed": 488,
+      "late_orders": 68,
+      "cancelled": 30,
+      "late_pct": 13.93
+    }
+  ],
+  "hours": [
+    {
+      "hub_name": "Запад",
+      "hour": 10,
+      "created": 245,
+      "completed": 236,
+      "late_orders": 19,
+      "late_pct": 8.05
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 11,
+      "created": 238,
+      "completed": 230,
+      "late_orders": 8,
+      "late_pct": 3.48
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 12,
+      "created": 245,
+      "completed": 238,
+      "late_orders": 8,
+      "late_pct": 3.36
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 13,
+      "created": 258,
+      "completed": 250,
+      "late_orders": 12,
+      "late_pct": 4.8
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 14,
+      "created": 250,
+      "completed": 244,
+      "late_orders": 11,
+      "late_pct": 4.51
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 15,
+      "created": 253,
+      "completed": 245,
+      "late_orders": 10,
+      "late_pct": 4.08
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 16,
+      "created": 253,
+      "completed": 248,
+      "late_orders": 10,
+      "late_pct": 4.03
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 17,
+      "created": 425,
+      "completed": 403,
+      "late_orders": 81,
+      "late_pct": 20.1
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 18,
+      "created": 428,
+      "completed": 400,
+      "late_orders": 71,
+      "late_pct": 17.75
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 19,
+      "created": 418,
+      "completed": 389,
+      "late_orders": 66,
+      "late_pct": 16.97
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 20,
+      "created": 237,
+      "completed": 227,
+      "late_orders": 12,
+      "late_pct": 5.29
+    },
+    {
+      "hub_name": "Запад",
+      "hour": 21,
+      "created": 253,
+      "completed": 243,
+      "late_orders": 9,
+      "late_pct": 3.7
+    },
+    {
+      "hub_name": "Север",
+      "hour": 10,
+      "created": 277,
+      "completed": 264,
+      "late_orders": 12,
+      "late_pct": 4.55
+    },
+    {
+      "hub_name": "Север",
+      "hour": 11,
+      "created": 287,
+      "completed": 274,
+      "late_orders": 16,
+      "late_pct": 5.84
+    },
+    {
+      "hub_name": "Север",
+      "hour": 12,
+      "created": 285,
+      "completed": 271,
+      "late_orders": 12,
+      "late_pct": 4.43
+    },
+    {
+      "hub_name": "Север",
+      "hour": 13,
+      "created": 285,
+      "completed": 271,
+      "late_orders": 14,
+      "late_pct": 5.17
+    },
+    {
+      "hub_name": "Север",
+      "hour": 14,
+      "created": 281,
+      "completed": 271,
+      "late_orders": 14,
+      "late_pct": 5.17
+    },
+    {
+      "hub_name": "Север",
+      "hour": 15,
+      "created": 286,
+      "completed": 278,
+      "late_orders": 15,
+      "late_pct": 5.4
+    },
+    {
+      "hub_name": "Север",
+      "hour": 16,
+      "created": 273,
+      "completed": 267,
+      "late_orders": 8,
+      "late_pct": 3.0
+    },
+    {
+      "hub_name": "Север",
+      "hour": 17,
+      "created": 437,
+      "completed": 403,
+      "late_orders": 307,
+      "late_pct": 76.18
+    },
+    {
+      "hub_name": "Север",
+      "hour": 18,
+      "created": 459,
+      "completed": 438,
+      "late_orders": 320,
+      "late_pct": 73.06
+    },
+    {
+      "hub_name": "Север",
+      "hour": 19,
+      "created": 451,
+      "completed": 416,
+      "late_orders": 312,
+      "late_pct": 75.0
+    },
+    {
+      "hub_name": "Север",
+      "hour": 20,
+      "created": 288,
+      "completed": 276,
+      "late_orders": 13,
+      "late_pct": 4.71
+    },
+    {
+      "hub_name": "Север",
+      "hour": 21,
+      "created": 284,
+      "completed": 272,
+      "late_orders": 9,
+      "late_pct": 3.31
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 10,
+      "created": 309,
+      "completed": 293,
+      "late_orders": 14,
+      "late_pct": 4.78
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 11,
+      "created": 315,
+      "completed": 304,
+      "late_orders": 13,
+      "late_pct": 4.28
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 12,
+      "created": 309,
+      "completed": 301,
+      "late_orders": 20,
+      "late_pct": 6.64
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 13,
+      "created": 317,
+      "completed": 304,
+      "late_orders": 16,
+      "late_pct": 5.26
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 14,
+      "created": 305,
+      "completed": 293,
+      "late_orders": 13,
+      "late_pct": 4.44
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 15,
+      "created": 311,
+      "completed": 293,
+      "late_orders": 11,
+      "late_pct": 3.75
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 16,
+      "created": 293,
+      "completed": 284,
+      "late_orders": 12,
+      "late_pct": 4.23
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 17,
+      "created": 485,
+      "completed": 460,
+      "late_orders": 89,
+      "late_pct": 19.35
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 18,
+      "created": 482,
+      "completed": 453,
+      "late_orders": 88,
+      "late_pct": 19.43
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 19,
+      "created": 485,
+      "completed": 458,
+      "late_orders": 91,
+      "late_pct": 19.87
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 20,
+      "created": 288,
+      "completed": 277,
+      "late_orders": 14,
+      "late_pct": 5.05
+    },
+    {
+      "hub_name": "Центр",
+      "hour": 21,
+      "created": 303,
+      "completed": 291,
+      "late_orders": 17,
+      "late_pct": 5.84
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 10,
+      "created": 234,
+      "completed": 225,
+      "late_orders": 13,
+      "late_pct": 5.78
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 11,
+      "created": 226,
+      "completed": 213,
+      "late_orders": 12,
+      "late_pct": 5.63
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 12,
+      "created": 216,
+      "completed": 210,
+      "late_orders": 5,
+      "late_pct": 2.38
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 13,
+      "created": 222,
+      "completed": 214,
+      "late_orders": 9,
+      "late_pct": 4.21
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 14,
+      "created": 221,
+      "completed": 213,
+      "late_orders": 10,
+      "late_pct": 4.69
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 15,
+      "created": 228,
+      "completed": 219,
+      "late_orders": 14,
+      "late_pct": 6.39
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 16,
+      "created": 230,
+      "completed": 222,
+      "late_orders": 10,
+      "late_pct": 4.5
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 17,
+      "created": 400,
+      "completed": 379,
+      "late_orders": 61,
+      "late_pct": 16.09
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 18,
+      "created": 392,
+      "completed": 370,
+      "late_orders": 63,
+      "late_pct": 17.03
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 19,
+      "created": 392,
+      "completed": 369,
+      "late_orders": 89,
+      "late_pct": 24.12
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 20,
+      "created": 224,
+      "completed": 216,
+      "late_orders": 14,
+      "late_pct": 6.48
+    },
+    {
+      "hub_name": "Юг",
+      "hour": 21,
+      "created": 218,
+      "completed": 214,
+      "late_orders": 11,
+      "late_pct": 5.14
+    }
+  ]
+}

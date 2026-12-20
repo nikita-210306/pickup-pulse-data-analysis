@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pickup Pulse · Операционный дашборд</title>
+<style>
+:root{color-scheme:light;--text:#14213a;--sub:#4c5a6c;--paper:#f0f3f6;--blue:#174e83;--mint:#bce5d2;--line:#dce4ec}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1180px;padding:3rem 1.25rem 3.5rem;margin:auto}h1{font-size:clamp(2rem,7vw,4.6rem);line-height:1;margin:.25rem 0 1rem;letter-spacing:-.05em}
+h2{font-size:1.42rem;margin:0 0 .4rem}.hero{padding:1.7rem 2rem 1.9rem;border-radius:22px;background:#102840;color:#fff}
+.eyebrow{font-size:.77rem;letter-spacing:.15em;font-weight:800;color:var(--mint);text-transform:uppercase}.hero p{margin:0;color:#dce9f3}
+.panel,.card{background:white;border:1px solid var(--line);border-radius:16px;padding:1.25rem;margin-top:1rem}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(145px,1fr));gap:.75rem}.card{padding:1rem}
+.card strong{display:block;font-size:clamp(1.45rem,3.8vw,2.4rem);letter-spacing:-.035em;color:var(--blue)}
+small,.muted{color:var(--sub)}.panel p{margin:.25rem 0 .7rem}.priority{border-left:6px solid #287263}
+label{font-weight:700}select{font:inherit;border:1px solid #aebaca;border-radius:8px;padding:.4rem;background:#fff}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;margin-top:.65rem;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid var(--line);padding:.5rem;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{font-size:.9rem}.peak{font-weight:750;color:#164b7d}
+svg{display:block;width:100%;height:auto}.trend-label{fill:#4c5a6c;font-size:12px}.trend-grid{stroke:#dbe4eb}
+footer{padding-top:1rem}.legend{font-size:.87rem}.warn{background:#fff1de}
+@media(max-width:720px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:1.5rem}.card{padding:.75rem}}
+</style></head>
+<body><main>
+<header class="hero"><div class="eyebrow">Операционная аналитика · синтетические данные</div>
+<h1>Pickup Pulse</h1><p>Просрочки в сервисе самовывоза. 4 пункта, 7 сентября – 4 октября 2026.</p></header>
+<div id="cards" class="cards" aria-label="Метрики за весь период"></div>
+<section class="panel priority"><h2>Куда смотреть в первую очередь</h2><p id="recommendation"></p><small>Это приоритет для проверки гипотезы, а не доказанная причина просрочек.</small></section>
+<section class="panel"><h2>Пункты и нагрузка</h2>
+<p class="muted">Фильтр меняет таблицу. Карточки, динамика и тепловая карта остаются итогами по всей сети.</p>
+<label for="period">Время оформления (МСК):</label>
+<select id="period"><option value="">Оба периода</option><option value="17–20">17:00–19:59</option><option value="остальное">Остальные часы</option></select>
+<div class="scroll"><table><thead><tr><th scope="col">Пункт</th><th scope="col">Время</th><th scope="col">Создано</th><th scope="col">Готово</th><th scope="col">Просрочено</th><th scope="col">Доля просрочек</th><th scope="col">Доля отмен</th><th scope="col">Вклад*</th></tr></thead><tbody id="segments"></tbody></table></div>
+<p class="muted legend">* Доля сегмента в числе всех просроченных заказов сети; знаменатель не меняется при фильтрации.</p></section>
+<section class="panel"><h2>Доля просрочек по дням</h2><p class="muted">Готовые после обещанного времени / все готовые заказы по дате оформления.</p>
+<div id="trend"></div></section>
+<section class="panel"><h2>Карта по часам</h2><p class="muted">Доля просрочек среди готовых. Наведение на ячейку показывает знаменатель. Более тёмные ячейки соответствуют большей доле.</p>
+<div class="scroll"><table id="hours"></table></div></section>
+<footer class="muted">Отмены учитываются отдельно, а не как своевременные. Ровно в обещанное время считается вовремя.</footer>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const d=JSON.parse(document.getElementById("data").textContent), n=new Intl.NumberFormat("ru-RU"), s=d.summary;
+const pct=(x)=>x==null?"—":n.format(x)+"%";
+const e=(id)=>document.getElementById(id);
+e("cards").innerHTML=[
+  ["Создано",n.format(s.created),"все заказы"],
+  ["Готово",n.format(s.completed),"подготовленные к выдаче"],
+  ["Просрочено",pct(s.late_pct),n.format(s.late_orders)+" из "+n.format(s.completed)+" готовых"],
+  ["Отменено",pct(s.cancelled_pct),n.format(s.cancelled)+" из "+n.format(s.created)+" заказов"]
+].map(([label,value,note])=>`<div class="card">${label}<strong>${value}</strong><small>${note}</small></div>`).join("");
+const first=d.hub_period[0], off=d.hub_period.find(x=>x.hub_name===first.hub_name&&x.period!==first.period);
+e("recommendation").textContent=`${first.hub_name}, ${first.period}: ${pct(first.late_pct)} просрочек (${n.format(first.late_orders)} из ${n.format(first.completed)}) против ${pct(off.late_pct)} в остальное время. На сегмент приходится ${pct(first.late_contribution_pct)} всех просрочек сети.`;
+function segments(){
+  const p=e("period").value;
+  e("segments").innerHTML=d.hub_period.filter(x=>!p||x.period===p).map(x=>`<tr><th scope="row">${x.hub_name}</th><td>${x.period}</td><td>${n.format(x.created)}</td><td>${n.format(x.completed)}</td><td>${n.format(x.late_orders)}</td><td class="peak">${pct(x.late_pct)}</td><td>${pct(x.cancelled_pct)}</td><td>${pct(x.late_contribution_pct)}</td></tr>`).join("");
+}
+e("period").addEventListener("change",segments);
+segments();
+const h=[...new Set(d.hours.map(x=>x.hour))], hubs=[...new Set(d.hours.map(x=>x.hub_name))];
+e("hours").innerHTML=`<thead><tr><th scope="col">Пункт</th>${h.map(x=>`<th scope="col">${x}:00</th>`).join("")}</tr></thead><tbody>${hubs.map(hub=>`<tr><th scope="row">${hub}</th>${h.map(hour=>{
+  const x=d.hours.find(c=>c.hub_name===hub&&c.hour===hour), strength=Math.min(0.35, (x?.late_pct??0)/200);
+  return x?`<td style="background:rgba(38,128,169,${strength})" title="${x.late_orders} из ${x.completed} готовых">${pct(x.late_pct)}</td>`:"<td>—</td>";
+}).join("")}</tr>`).join("")}</tbody>`;
+const W=1040,H=215,left=45,right=20,top=16,bottom=32, cap=Math.max(5,Math.ceil(Math.max(...d.days.map(x=>x.late_pct))/5)*5);
+const xx=i=>left+i*(W-left-right)/(d.days.length-1), yy=v=>top+(cap-v)*(H-top-bottom)/cap;
+const grid=[0,1,2,3,4].map(i=>{const v=i*cap/4,y=yy(v);return `<line class="trend-grid" x1="${left}" y1="${y}" x2="${W-right}" y2="${y}"/><text class="trend-label" x="0" y="${y+4}">${pct(v)}</text>`;}).join("");
+const points=d.days.map((x,i)=>xx(i)+","+yy(x.late_pct)).join(" ");
+const dots=d.days.map((x,i)=>`<circle cx="${xx(i)}" cy="${yy(x.late_pct)}" r="3.5" fill="#174e83"><title>${x.order_date}: ${pct(x.late_pct)} (${x.late_orders} / ${x.completed})</title></circle>`).join("");
+const labels=[0,7,14,21,27].map(i=>`<text class="trend-label" x="${xx(i)}" y="${H-5}" text-anchor="${i===27?"end":"middle"}">${d.days[i].order_date.slice(5).split("-").reverse().join(".")}</text>`).join("");
+e("trend").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Динамика доли просрочек по датам">${grid}<polyline points="${points}" fill="none" stroke="#174e83" stroke-width="2.5"/>${dots}${labels}</svg>`;
+</script></body></html>
